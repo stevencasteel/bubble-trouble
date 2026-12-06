@@ -7,3 +7,6 @@ export_credentials.cfg
 
 # OS
 .DS_Store
+
+# Web export output
+build/
