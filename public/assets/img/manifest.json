@@ -1,0 +1,31 @@
+{
+  "images": [
+    "bubble_film.webp",
+    "decor_anemone.webp",
+    "decor_coral_a.webp",
+    "decor_coral_b.webp",
+    "decor_kelp_a.webp",
+    "decor_kelp_b.webp",
+    "decor_rock_a.webp",
+    "decor_vent.webp",
+    "decor_wreck.webp",
+    "icon_180.png",
+    "icon_192.png",
+    "icon_512.png",
+    "keyart_title.webp",
+    "og_card.jpg",
+    "portrait_clawd.webp",
+    "portrait_gnasher.webp",
+    "portrait_spitz.webp",
+    "portrait_voltz.webp",
+    "portrait_whirl.webp",
+    "seabed_abyss.webp",
+    "seabed_reef.webp",
+    "seabed_shallows.webp",
+    "seabed_wreck.webp",
+    "vista_abyss.webp",
+    "vista_reef.webp",
+    "vista_shallows.webp",
+    "vista_wreck.webp"
+  ]
+}

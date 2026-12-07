@@ -1,0 +1,29 @@
+{
+  "name": "clawds-deep-dive",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Clawd's Deep Dive: a push-and-crush underwater maze arcade game for the browser.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --bypass-lock",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --bypass-lock",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "shot": "node tools/shot.mjs",
+    "gen:audio": "node tools/gen_audio.mjs",
+    "process:art": "node tools/process-art.mjs"
+  },
+  "dependencies": {
+    "@fontsource/fredoka": "^5.3.0",
+    "pixi-filters": "^6.1.5",
+    "pixi.js": "^8.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "playwright": "^1.65.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}
