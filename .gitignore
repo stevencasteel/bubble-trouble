@@ -1,15 +1,3 @@
-# Godot 4+
-.godot/
-**/.godot/
-/android/
-*.translation
-export.cfg
-export_credentials.cfg
-
-# OS
-.DS_Store
-
-<<<<<<< HEAD
 # Web
 node_modules/
 dist/
@@ -17,7 +5,11 @@ art/source/
 test-results/
 playwright-report/
 bubble-trouble-codebase.txt
-=======
-# Web export output
-build/
->>>>>>> origin/main
+*.zip
+
+# Godot leftovers (the prototype lives at tag godot-prototype)
+.godot/
+**/.godot/
+
+# OS
+.DS_Store
