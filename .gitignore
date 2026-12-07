@@ -9,6 +9,7 @@ export_credentials.cfg
 # OS
 .DS_Store
 
+<<<<<<< HEAD
 # Web
 node_modules/
 dist/
@@ -16,3 +17,7 @@ art/source/
 test-results/
 playwright-report/
 bubble-trouble-codebase.txt
+=======
+# Web export output
+build/
+>>>>>>> origin/main
